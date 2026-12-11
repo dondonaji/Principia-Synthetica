@@ -1,0 +1,7 @@
+{
+  "name": "Principia Synthetica: Física, Matemáticas y WebGL2 de la Síntesis Sonora",
+  "description": "Estudio formal, físico y matemático de los procesos de generación y control del sonido sintetizado: osciladores, modulación en frecuencia (FM/PM y funciones de Bessel), síntesis aditiva/sustractiva, tablas de ondas y modelado físico con visualización WebGL2 en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
